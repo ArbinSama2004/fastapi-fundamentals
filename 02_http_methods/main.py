@@ -1,3 +1,6 @@
+"""
+HTTP, Retrieve method to get patient record, when the /view endpoint is hit, then patient record is returned as response
+"""
 from fastapi import FastAPI
 import json
 
