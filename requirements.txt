@@ -1,0 +1,5 @@
+# import fastapi
+fastapi == 0.168.4
+
+# import uvicorn
+uvicorn == 0.58.0
