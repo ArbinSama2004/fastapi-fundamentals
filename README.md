@@ -8,18 +8,18 @@ This repository documents my learning and practical implementation of FastAPI, s
 
 Each topic is organized into separate directories to keep implementations structured and easy to follow.
 
-## Learning Progress
+## Topics
 
-- [x] FastAPI introduction and application setup
-- [ ] HTTP methods (GET, POST, PUT, DELETE)
-- [ ] Path and query parameters
-- [ ] Pydantic and data validation
-- [ ] Request body handling
-- [ ] CRUD operations
-- [ ] Machine Learning model serving
-- [ ] API improvements
-- [ ] Docker and containerization
-- [ ] Deployment
+- FastAPI introduction and application setup
+- HTTP methods (GET, POST, PUT, DELETE)
+- Path and query parameters
+- Pydantic and data validation
+- Request body handling
+- CRUD operations
+- Machine Learning model serving
+- API improvements
+- Docker and containerization
+- Deployment
 
 ## Tech Stack
 
