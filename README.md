@@ -42,7 +42,7 @@ cd fastapi-learning
 
 ```bash
 python3 -m venv myenv
-source myenv/bin/activate
+source .myenv/bin/activate
 ```
 
 ### 3. Install dependencies
@@ -56,8 +56,9 @@ pip install -r requirements.txt
 Navigate to the relevant topic directory and run:
 
 ```bash
-uvicorn main:app --reload
+uvicorn folder.python_script_without_extension:app --reload
 ```
+`example: uvicorn 01_basics.basics:app --reload`
 
 ### 5. Explore API documentation
 
@@ -69,7 +70,3 @@ Once the application is running, visit:
 ## Learning Resource
 
 [FastAPI for Machine Learning – CampusX](https://www.youtube.com/playlist?list=PLKnIA16_RmvZ41tjbKB2ZnwchfniNsMuQ)
-
----
-
-*This repository is continuously updated as I learn, experiment, and implement new FastAPI concepts.*
