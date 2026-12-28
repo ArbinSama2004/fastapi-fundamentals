@@ -1,6 +1,8 @@
 """
 PUT HTTP method to udpate patient informaiton,
 new pydantic model is created making the fields not required
+
+And add delete endpoint for client/user to delete patient information from database i.e. json file
 """
 
 from fastapi import FastAPI, HTTPException
@@ -134,3 +136,22 @@ def update_patient(patient_id: str, patient_udpate: PatientUpdate):
     
     return JSONResponse(status_code=200, content={'message':'patient updated successfully'})
 
+# create delete endpoint
+@app.delete('/delete/{patient_id}')
+def delete_patient(patient_id: str):
+    
+    # load data
+    data = load_data()
+    
+    # check if the patient exists
+    if patient_id not in data:
+        raise HTTPException(status_code=404, detail='patient not found')
+    
+    # delete patient
+    del data[patient_id]
+    
+    # save the data
+    save_data(data)
+    
+    return JSONResponse(status_code=200, content={"message": f"Patient {patient_id} deleted successfully"})
+    
