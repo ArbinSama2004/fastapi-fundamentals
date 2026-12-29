@@ -28,6 +28,7 @@ Each topic is organized into separate directories to keep implementations struct
 - Pydantic
 - Uvicorn
 - Docker
+- Streamlit
 
 ## Getting Started
 
@@ -51,7 +52,7 @@ source .myenv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 4. Run the application
+### 4. Run the FastAPI application
 
 Navigate to the relevant topic directory and run:
 
@@ -59,6 +60,12 @@ Navigate to the relevant topic directory and run:
 uvicorn folder.python_script_without_extension:app --reload
 ```
 `example: uvicorn 01_basics.basics:app --reload`
+
+### 5. Run Streamlit
+
+```bash
+streamlit run 07_ml_model_serving/frontend.py
+```
 
 ### 5. Explore API documentation
 
